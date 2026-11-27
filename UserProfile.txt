@@ -1,5 +1,5 @@
 {
 	"userId": 6,
-	"assetIdTracker": 4064,
+	"assetIdTracker": 4067,
 	"userName": "RuneFace"
 }

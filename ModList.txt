@@ -1,6 +1,14 @@
 {
 	"modSettings": [
 		{
+			"mod_CreatorName": "Shaan",
+			"mod_Name": "Extra Emissions",
+			"setting_LoadOrder": 20,
+			"setting_Loaded": false,
+			"mod_Page": "",
+			"isUpdating": false
+		},
+		{
 			"mod_CreatorName": "Default",
 			"mod_Name": "Default",
 			"setting_LoadOrder": 0,
