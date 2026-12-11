@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated using SpeedTree tools -->
+<Materials Count="2" Packer="_Standard">
+	<Material ID="3" Name="CedarBranch01_Mat" TwoSided="0" UserData="" VertexOpacity="0" FlipNormalsOnBackside="0">
+		<Map Index="0" File="CedarBranch01_Color.png" />
+		<Map Index="1" File="CedarBranch01_Normal.png" />
+		<Map Index="2" File="CedarBranch01_SS.png" />
+	</Material>
+	<Material ID="4" Name="LiveOakBark_Mat" TwoSided="0" UserData="" VertexOpacity="0" FlipNormalsOnBackside="0">
+		<Map Index="0" File="LiveOakBark_Color.png" />
+		<Map Index="1" File="LiveOakBark_Normal.png" />
+		<Map Index="2" File="LiveOakBark_SS.png" />
+	</Material>
+</Materials>
